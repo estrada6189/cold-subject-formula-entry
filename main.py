@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Formula: [Name], your [broken detail] cost you [number] [calls] this week | Example: Jon, your 404 demo link cost you 6 calls this week"
+TEXT = "Formula: [Name], saw your [broken detail] — cost you [number] [calls] this week? | Example: Jon, saw your 404 demo link — cost you 6 calls this week?"
 
 
 def main():
